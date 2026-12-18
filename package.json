@@ -1,0 +1,33 @@
+{
+  "name": "unicode-chess",
+  "version": "1.0.0",
+  "description": "Convert between Unicode chess symbols (♔♕♖♗♘♙♚♛♜♝♞♟) and standard notation: piece letters, FEN, SAN and PGN.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test test/",
+    "prepublishOnly": "npm test && npm run build"
+  },
+  "keywords": ["chess", "unicode", "fen", "pgn", "san", "figurine", "notation"],
+  "author": "Alexander Shoup (https://callme.al)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/4-x/unicode-chess.git"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0"
+  }
+}
